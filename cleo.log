@@ -1,0 +1,47 @@
+30/03/2026 17:08:57.271 Log started.
+30/03/2026 17:08:57.271 Unprotecting memory region '.text': 0x00001000 (size: 0x00456000)
+30/03/2026 17:08:57.271 Unprotecting memory region '.rdata': 0x00458000 (size: 0x0004C000)
+30/03/2026 17:08:57.271 Unprotecting memory region '.text': 0x008B1000 (size: 0x0064A000)
+30/03/2026 17:08:57.271 Unloading plugins...
+30/03/2026 17:08:57.271 Loading plugin cleo/FileSystemOperations.cleo
+30/03/2026 17:08:57.271 Loading plugin cleo/IniFiles.cleo
+30/03/2026 17:08:57.272 Loading plugin cleo/IntOperations.cleo
+30/03/2026 17:08:57.272 Started on game of version: SA 1.0 us
+30/03/2026 17:08:57.272 Injecting MenuStatusNotifier...
+30/03/2026 17:08:57.272 Replacing call: 0x0057B9FD
+30/03/2026 17:08:57.272 Injecting DmaFix...
+30/03/2026 17:08:57.272 Replacing call: 0x0053E981
+30/03/2026 17:08:57.272 Injecting TextManager...
+30/03/2026 17:08:57.272 Injecting function at: 0x006A0050
+30/03/2026 17:08:57.272 Injecting SoundSystem...
+30/03/2026 17:08:57.272 Replacing call: 0x007487A8
+30/03/2026 17:08:57.272 Injecting CustomOpcodeSystem...
+30/03/2026 17:08:57.272 Injecting ScriptEngine...
+30/03/2026 17:08:57.272 Replacing call: 0x0046A21B
+30/03/2026 17:08:57.272 Replacing call: 0x0058D552
+30/03/2026 17:08:57.272 Replacing call: 0x0058FCE4
+30/03/2026 17:08:57.272 Replacing call: 0x0053BDD7
+30/03/2026 17:08:57.272 Replacing call: 0x005BA340
+30/03/2026 17:08:57.272 Replacing call: 0x005D4FD7
+30/03/2026 17:08:57.272 Replacing call: 0x005D18F0
+30/03/2026 17:08:57.272 Replacing call: 0x005D14D5
+30/03/2026 17:08:57.272 Injecting function at: 0x004667DB
+30/03/2026 17:08:57.780 Creating main window...
+30/03/2026 17:08:57.785 Found sound device 0: No sound
+30/03/2026 17:08:57.785 Found sound device 1 (default): Headset Earphone (G435 Wireless Gaming Headset)
+30/03/2026 17:08:57.785 Found sound device 2: AF27H1 (NVIDIA High Definition Audio)
+30/03/2026 17:08:57.785 Found sound device 3: Динамики (fifine Microphone)
+30/03/2026 17:08:57.785 Found sound device 4: Realtek Digital Output (Realtek(R) Audio)
+30/03/2026 17:08:57.785 On system found 5 devices, 5 enabled devices, assuming device to use: 1 (Headset Earphone (G435 Wireless Gaming Headset))
+30/03/2026 17:08:57.796 SoundSystem initialized
+30/03/2026 17:08:57.798 Floating-point audio supported!
+30/03/2026 17:08:57.798 Audio hardware acceleration disabled (no EAX)
+30/03/2026 17:09:22.397 Scripts exclusively initialized
+30/03/2026 17:09:22.399 Deleting dynamic fxts...
+30/03/2026 17:09:22.399 Cleaning up script data... 0 files, 0 libs, 0 file scans, 0 allocations...
+30/03/2026 17:09:22.399 Searching for cleo scripts
+30/03/2026 17:09:22.399 Loading custom script EasyCMD.cs...
+30/03/2026 17:09:22.400 Registering custom script named EasyCMD
+30/03/2026 17:09:22.400 Loading custom script ForceAniso.cs...
+30/03/2026 17:09:22.400 Registering custom script named ForceAn
+30/03/2026 17:09:22.404 Unregistering custom script named ForceAn
